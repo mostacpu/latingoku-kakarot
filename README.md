@@ -4,7 +4,7 @@ Mod para **Dragon Ball Z: Kakarot** (PC, Steam) que reemplaza las voces en ingl�
 
 ## ⬇️ Descarga
 
-👉 **[Bajar la última versión](https://github.com/mostacpu/latingoku-kakarot/releases/latest)** — bajá solo **Instalador_LatinGoku.zip**; el instalador se encarga del resto.
+👉 **[Bajar la última versión](https://github.com/mostacpu/latingoku-kakarot/releases/latest)** — bajá solo **Instalador_LatinGoku.exe**; el instalador se encarga del resto.
 
 ## Qué trae
 
@@ -34,13 +34,13 @@ Gritos, golpes, técnicas, cargas de ki, saltos y frases de combate.
 - **Saga de Freezer:** completa.
 - **Saga de los Androides y Cell:** la mitad.
 
-### Visor de cinemáticas dentro del juego
-Con la tecla **F7** abrís un menú para ver cualquier cinemática sin salir del juego. Necesita UE4SS; si no lo tenés, el resto del mod funciona igual.
-
 ## Instalación
-1. Bajá **Instalador_LatinGoku.zip** de la [última versión](https://github.com/mostacpu/latingoku-kakarot/releases/latest).
-2. Descomprimilo en una carpeta fija y abrí **1 - INSTALAR.bat**.
-3. Tocá **Instalar / actualizar**. Encuentra el juego solo, baja el mod (unos 12 GB) y lo instala.
+1. Bajá **Instalador_LatinGoku.exe** de la [última versión](https://github.com/mostacpu/latingoku-kakarot/releases/latest) y abrilo.
+2. Tocá **Instalar / actualizar**. Encuentra el juego solo, baja el mod (unos 12 GB) y lo instala.
+
+Si Windows dice "Windows protegió su PC", tocá **Más información > Ejecutar de todas formas**: aparece porque el .exe no tiene firma digital.
+
+El mod queda guardado en una carpeta **LatinGoku**, en la biblioteca de Steam donde tenés el juego. No la borres: de ahí se actualiza. Si ya tenías la versión en ZIP, poné el .exe en esa carpeta (al lado de *archivos*) antes de abrirlo, así no baja todo de nuevo.
 
 **Requisitos:** juego actualizado en Steam (Remaster) y unos 25 GB libres.
 
@@ -48,9 +48,15 @@ Con la tecla **F7** abrís un menú para ver cualquier cinemática sin salir del
 Marcá **Actualizar solo** en el instalador. Al prender la PC se fija cada 2 días si hay una versión nueva, baja **solo lo que cambió** (unos MB, no los 12 GB de nuevo) y se cierra: no queda nada abierto. Nunca instala con el juego abierto.
 
 ## Para quitarlo
-Abrí **2 - DESINSTALAR.bat**: el juego vuelve a las voces originales.
+Abrí el instalador y tocá **Desinstalar**: el juego vuelve a las voces originales.
 
 ## Lo que viene
 - Terminar los diálogos de la Saga de Freezer.
 - Voces de Chaoz, Saibaman, Cui y Appule.
 - Sagas de Cell y Majin Buu.
+
+## Créditos
+- **LatinGoku:** hecho por Mosta.
+- **Voces de pelea:** salen del mod de voces en español latino **VoiceLAT** para Dragon Ball: Sparking! ZERO. Todo el crédito por esas voces es de sus autores.
+- **Diálogos y cinemáticas:** audio del doblaje latino de la serie Dragon Ball Z, con las voces de sus actores de doblaje.
+- **Aviso:** algunas líneas de diálogo que no existen en la serie se hicieron con voces generadas por inteligencia artificial (Fish Audio).
